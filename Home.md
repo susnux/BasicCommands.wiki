@@ -81,7 +81,8 @@ private:
     std::vector<Particle*> m_particles;
 };
 
-#endif```
+#endif
+```
 
 ## ParticleSystem.cpp
 ```cpp
@@ -194,7 +195,8 @@ std::string ParticleSystem::getNumberOfParticlesString()
     std::ostringstream oss;
     oss << m_particles.size();
     return oss.str();
-}```
+}
+```
 
 ## main.cpp 
 ```cpp
@@ -278,7 +280,8 @@ int main()
     }
 
     return 0;
-}```
+}
+```
 
 ## Credits
 The original article was written by the user Lillebror.
